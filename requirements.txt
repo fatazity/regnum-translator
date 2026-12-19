@@ -1,0 +1,9 @@
+mss>=9.0
+pillow>=10.0
+pytesseract>=0.3.10
+numpy>=1.24
+# Fallback translator only; the primary path uses urllib against Google's
+# public gtx endpoint and needs nothing installed.
+deep-translator>=1.11
+# X11/XWayland capture backend. Not needed on Windows, where mss works.
+python-xlib>=0.33 ; sys_platform == "linux"

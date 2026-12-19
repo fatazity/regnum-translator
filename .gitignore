@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Per-user state produced at runtime
+config.json
+tabbar_template.png
+selftest_*.png
+*.bak
