@@ -60,7 +60,7 @@ sudo apt install tesseract-ocr tesseract-ocr-spa tesseract-ocr-eng
 ### Instalación
 
 ```bash
-git clone <este-repositorio> regnum-translator
+git clone https://github.com/fatazity/regnum-translator.git
 cd regnum-translator
 python3 -m venv venv
 ./venv/bin/python -m pip install -r requirements.txt
